@@ -1,0 +1,117 @@
+Writing Prompts
+________________________________________________________________________________________________________________________________________________________________________
+
+Use Case 1: Long-Form Blog Post Generator (Advanced)
+
+ Prompt: 
+Act as an expert content writer and SEO specialist. Write a 700-word blog post on "{topic}". Structure the article with:
+- Engaging introduction (hook the reader)
+- 3–4 subheadings with clear explanations
+- Real-world examples
+- Conclusion with key takeaways  
+
+Use a conversational tone and optimize for readability.
+
+ Input Example: 
+Topic: Benefits of Remote Work  
+
+ Output Example: 
+Remote work has transformed how professionals approach their careers...
+
+ Why this works: 
+- Combines role prompting (writer + SEO expert)  
+- Clear structure ensures high-quality output  
+- Improves engagement and readability  
+________________________________________________________________________________________________________________________________________________________________________
+
+Use Case 2: LinkedIn Post Generator (High Engagement)
+
+ Prompt: 
+Act as a LinkedIn influencer. Write a viral LinkedIn post about "{topic}". Follow this structure:
+- Strong hook in the first line  
+- Short paragraphs (1–2 lines each)  
+- Personal tone or storytelling  
+- End with a question or call-to-action  
+
+Keep it under 150 words.
+
+ Input Example: 
+Topic: Learning new skills  
+
+ Output Example: 
+Most people wait to feel ready.  
+
+That’s the problem.  
+
+ Why this works: 
+- Platform-specific optimization  
+- Short-form structure improves engagement  
+- Emotional tone increases relatability  
+________________________________________________________________________________________________________________________________________________________________________
+
+Use Case 3: Story Generator (Creative Writing)
+
+ Prompt: 
+Act as a creative storyteller. Write a short story based on the following idea: "{idea}". Include:
+- A compelling beginning  
+- Conflict or challenge  
+- Meaningful ending  
+
+Keep the story under 300 words and make it emotionally engaging.
+
+ Input Example: 
+Idea: A robot learning human emotions  
+
+ Output Example: 
+The robot wasn’t supposed to feel anything...
+
+ Why this works: 
+- Encourages creativity within constraints  
+- Clear narrative structure  
+- Emotional engagement improves quality  
+________________________________________________________________________________________________________________________________________________________________________
+
+Use Case 4: Professional Email Writer
+
+ Prompt: 
+Act as a professional communication expert. Write a formal email for the following purpose: "{purpose}". Include:
+- Clear subject line  
+- Polite opening  
+- Concise body  
+- Professional closing  
+
+Tone should be polite and professional.
+
+ Input Example: 
+Purpose: Request for internship opportunity  
+
+ Output Example: 
+Subject: Inquiry Regarding Internship Opportunity  
+
+Dear Sir/Madam,  
+
+ Why this works: 
+- Defines tone and format  
+- Practical real-world use  
+- Structured output ensures clarity  
+________________________________________________________________________________________________________________________________________________________________________
+
+Use Case 5: Content Rewriter & Improver
+
+ Prompt: 
+Act as an expert editor. Rewrite the following text to improve clarity, tone, and engagement. Make it more professional and concise while keeping the original meaning.
+
+Text: "{input_text}"
+
+ Input Example: 
+Text: This product is really good and helps a lot  
+
+ Output Example: 
+This product delivers excellent performance and provides significant value...
+
+ Why this works: 
+- Focuses on transformation (not generation)  
+- Improves quality of existing content  
+- Useful in real-world editing tasks  
+
+________________________________________________________________________________________________________________________________________________________________________

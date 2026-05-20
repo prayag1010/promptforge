@@ -1,0 +1,115 @@
+Coding Prompts
+_____________________________________________________________________________________________________________________________________________________________________________________
+
+Use Case 1: Code Debugging Assistant (Advanced)
+
+ Prompt: 
+Act as a senior software engineer. Analyze the following code and:
+- Identify any bugs or errors  
+- Explain the root cause clearly  
+- Provide a corrected versinjskcon of the code  
+- Suggest improvements for readability and performance  
+
+Code:
+
+ Input Example: 
+Python function with logical error  
+
+ Output Example: 
+- Issue: Incorrect loop condition  
+- Fix: Updated loop logic  
+- Improved code: ...  
+
+ Why this works: 
+- Role prompting ensures expert-level response  
+- Multi-step instructions improve accuracy  
+- Encourages both fixing and optimization  
+_____________________________________________________________________________________________________________________________________________________________________________________
+
+Use Case 2: Code Explanation (Beginner-Friendly)
+
+ Prompt: 
+Act as a programming instructor. Explain the following code in simple terms for a beginner. Break it down line-by-line and explain what each part does. Use examples if necessary.
+
+Code:
+
+ Input Example: 
+JavaScript function  
+
+ Output Example: 
+This function takes an input and loops through...  
+
+ Why this works: 
+- Adapts complexity to audience level  
+- Structured explanation improves clarity  
+- Useful for learning and teaching  
+_____________________________________________________________________________________________________________________________________________________________________________________
+
+Use Case 3: Algorithm Generator
+
+ Prompt: 
+Act as a computer science expert. Write an efficient algorithm to solve the following problem: "{problem}". Provide:
+- Step-by-step approach  
+- Code implementation in {language}  
+- Time and space complexity analysis  
+
+ Input Example: 
+Problem: Find the largest element in an array  
+Language: Python  
+
+ Output Example: 
+Approach: Iterate through array...  
+
+ Why this works: 
+- Combines theory + implementation  
+- Includes complexity analysis (important for interviews)  
+- Produces structured, complete answers  
+_____________________________________________________________________________________________________________________________________________________________________________________
+
+Use Case 4: Code Refactoring & Optimization
+
+ Prompt: 
+Act as a senior developer. Refactor the following code to:
+- Improve readability  
+- Optimize performance  
+- Follow best practices  
+
+Explain the changes made.
+
+Code:
+
+ Input Example: 
+Unoptimized Python code  
+
+ Output Example: 
+- Improved variable names  
+- Reduced time complexity  
+- Cleaner structure  
+
+ Why this works: 
+- Focuses on improvement, not just generation  
+- Demonstrates real-world coding practices  
+- Encourages clean code principles  
+_____________________________________________________________________________________________________________________________________________________________________________________
+
+Use Case 5: API Integration Helper
+
+ Prompt: 
+Act as a software engineer. Provide a step-by-step guide to integrate the {API_name} API using {language}. Include:
+- Required setup  
+- Sample code  
+- Explanation of key parts  
+- Common errors and how to fix them  
+
+ Input Example: 
+API: OpenWeather API  
+Language: Python  
+
+ Output Example: 
+Step 1: Install requests library...  
+
+ Why this works: 
+- Practical real-world application  
+- Combines explanation + implementation  
+- Helps developers actually build things  
+_____________________________________________________________________________________________________________________________________________________________________________________

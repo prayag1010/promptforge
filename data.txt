@@ -1,0 +1,140 @@
+Data Analysis & Processing Prompts
+
+This section contains prompts designed for extracting insights, summarizing datasets, cleaning data, and supporting data-driven decisions using AI.
+________________________________________________________________________________________________________________________________________________________
+
+Use Case 1: Data Summarization
+
+Prompt:
+Act as a data analyst. Summarize the following dataset and highlight:
+- Key trends  
+- Important observations  
+- Any anomalies  
+
+Dataset:
+{data_input}
+
+Input Example:
+Sales Data (Last 5 Days):-
+Day 1: $200
+Day 2: $250
+Day 3: $180
+Day 4: $300
+Day 5: $270
+
+Output Example:
+- Sales show an overall upward trend  
+- Peak sales on Day 4 ($300)  
+- Slight drop on Day 3 indicates fluctuation  
+
+Why this works:
+- Clear role assignment  
+- Structured instructions  
+- Focus on insights  
+________________________________________________________________________________________________________________________________________________________
+
+Use Case 2: Insight Generation
+
+Prompt:
+Analyze the dataset and provide actionable insights. Focus on:
+- Patterns  
+- Business implications  
+- Recommendations  
+
+Dataset:
+{data_input}
+
+Input Example:
+Website Traffic:
+Mon: 1200
+Tue: 1350
+Wed: 1600
+Thu: 1800
+Fri: 2200
+
+Output Example:
+- Traffic increases throughout the week  
+- Highest engagement on Friday  
+- Recommendation: Schedule campaigns toward end of week  
+
+Why this works:
+- Goes beyond summary  
+- Focuses on business decisions  
+________________________________________________________________________________________________________________________________________________________
+
+Use Case 3: Data Cleaning Assistant
+
+Prompt:
+Clean and standardize the dataset:
+- Remove inconsistencies  
+- Fix formatting issues  
+- Handle missing values  
+
+Dataset:
+{data_input}
+
+Input Example:
+Name, Age, Salary
+John, 25, 50000
+Jane, , 60000
+Doe, 30, fifty thousand
+
+Output Example:
+Name, Age, Salary
+John, 25, 50000
+Jane, N/A, 60000
+Doe, 30, 50000
+
+Why this works:
+- Defines clear cleaning tasks  
+- Produces structured output  
+________________________________________________________________________________________________________________________________________________________
+
+Use Case 4: SQL Query Generator
+
+Prompt:
+Generate an SQL query based on the requirement.
+
+Requirement:
+{query_requirement}
+
+Input Example:
+Find top 3 highest-paid employees from Employees table
+
+Output Example:
+sql
+SELECT name, salary
+FROM Employees
+ORDER BY salary DESC
+LIMIT 3;
+
+Why this works:
+-Converts natural language into SQL
+-Useful for real-world data querying
+________________________________________________________________________________________________________________________________________________________
+
+Use Case 5: Data Visualization Suggestion
+
+Prompt:
+Suggest the best data visualization type for the dataset and explain why.
+
+Dataset:
+
+{data_input}
+
+Input Example:
+Monthly Revenue:-
+Jan: 1000  
+Feb: 1500  
+Mar: 2000  
+Apr: 1800  
+
+Output Example:
+Recommended: Line Chart
+Reason: Best for showing trends over time
+
+Why this works:
+-Connects analysis with visualization
+-Helps in decision-making
+________________________________________________________________________________________________________________________________________________________
+

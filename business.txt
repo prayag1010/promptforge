@@ -1,0 +1,112 @@
+Business & Marketing Prompts
+
+@Use Case 1: High-Converting Product Description
+
+Prompt:
+Act as a professional marketing copywriter. Write a compelling product description for {product}. Target audience: {audience}. Highlight key benefits, unique selling points, and emotional appeal. @Use persuasive language and end with a strong call-to-action.
+
+Input Example:
+Product: Smart Fitness Watch  
+Audience: Young professionals  
+
+Output Example:
+Upgrade your lifestyle with the Smart Fitness Watch — designed for ambitious professionals who value both performance and style...
+
+Why this works:
+- Role-based prompting ensures expert tone  
+- Clear audience targeting improves relevance  
+- CTA increases conversion focus  
+_______________________________________________________________________________________________________________________________________
+
+@Use Case 2: Social Media Ad Copy Generator
+
+Prompt:
+Act as a digital marketing expert. Create 3 high-converting social media ads for {product/service}. Each ad should include:
+- A hook (attention-grabbing first line)
+- Key benefit
+- Call-to-action  
+Keep each ad under 50 words and make it engaging.
+
+Input Example:
+Product: Online coding course  
+
+Output Example:
+Ad 1:  
+Want to become a developer in 90 days? Learn coding the smart way...
+
+Why this works:
+- Structured output ensures consistency  
+- Constraints (word limit) improve clarity  
+- Multiple variations increase usability  
+_______________________________________________________________________________________________________________________________________
+
+@Use Case 3: Business Idea Generator
+
+Prompt:
+Act as a startup consultant. Generate 5 innovative business ideas in the {industry} industry. For each idea, include:
+- Problem it solves  
+- Target audience  
+- Revenue model  
+- Unique advantage  
+
+Input Example:
+Industry: HealthTech  
+
+Output Example:
+1. AI-based diet planner...  
+
+Why this works:
+- Multi-output format increases value  
+- Structured thinking improves clarity  
+- Encourages creative yet practical ideas  
+_______________________________________________________________________________________________________________________________________
+
+@Use Case 4: Competitor Analysis Summary
+
+Prompt:
+Act as a business analyst. Analyze the following competitors: {competitors}. Provide a structured comparison including:
+- Strengths  
+- Weaknesses  
+- Market positioning  
+- Key differentiators  
+
+Present the output in bullet points.
+
+Input Example:
+Competitors: Netflix, Amazon Prime  
+
+Output Example:
+Netflix:  
+- Strengths: Strong original content...  
+
+Why this works:
+- Forces analytical thinking  
+- Structured format improves readability  
+- @Useful for real-world strategy  
+_______________________________________________________________________________________________________________________________________
+
+@Use Case 5: Email Marketing Campaign
+
+Prompt:
+Act as an email marketing specialist. Write a promotional email for {product/service}. Include:
+- Engaging subject line  
+- Personalized opening  
+- Key benefits  
+- Call-to-action  
+
+Keep the tone friendly and persuasive.
+
+Input Example:
+Product: AI Resume Builder  
+
+Output Example:
+Subject: Build Your Dream Resume in Minutes 
+
+Hi there,  
+Struggling to create a standout resume?  
+
+Why this works:
+- Covers full email structure  
+- Combines personalization + persuasion  
+- Practical business @use case  
+
