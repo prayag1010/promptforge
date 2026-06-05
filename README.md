@@ -6,10 +6,15 @@ ________________________________________________________________________________
 Features:-
 
 Curated, high-quality prompt templates
+
 Category-based organization (writing, coding, marketing, etc.)
+
 Smart search & filtering system
+
 Plug-and-play prompts for AI tools
+
 JSON/YAML structured storage
+
 Easily extensible for custom use cases
 ___________________________________________________________________________________________________________________________________________________________________
 
